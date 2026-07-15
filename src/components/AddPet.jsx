@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useState } from 'react'
+import NavigationBar from './NavigationBar'
 
 const AddPet = () => {
       const[input, changeInput]=useState({
@@ -41,6 +42,7 @@ const AddPet = () => {
 
   return (
      <div>
+        <NavigationBar/>
 <h1><center>Add Pet</center></h1>
 <div className="row g-3">
 

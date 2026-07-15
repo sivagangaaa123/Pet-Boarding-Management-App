@@ -4,15 +4,29 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import AddPet from './components/AddPet'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import ViewAllPets from './components/ViewAllPets'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <AddPet/>
+     <BrowserRouter>
+     <Routes>
+      <Route path='/' element={<AddPet/>} />
+      <Route path='/view' element={<ViewAllPets/>} />
+     </Routes>
+     </BrowserRouter>
     </>
   )
 }
 
 export default App
+
+
+
+
+     
+  
+
